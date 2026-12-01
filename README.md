@@ -78,6 +78,12 @@ I am currently exploring workflow-facing AI, including clinical agents, deployab
 - [2026] VIGIL accepted to ECCV.
 - [2026] One paper accepted to *Neural Networks*.
 
+## Academic Service
+
+- **Program Chair & Organizer:** [1st Latent Visual Reasoning (LVR) Workshop](https://chenliu-1996.github.io/LVR-WACV2027/), WACV 2027.
+- **Conference Reviewer:** ICASSP 2027; IJCAI 2027; ICLR 2026; WWW 2026; NeurIPS 2026; ACM MM 2026; ACL ARR 2026; MICCAI 2026; CVPR 2026; AAAI 2025–2026; ISBI 2025–2026; WACV 2024–2026.
+- **Journal Reviewer:** npj Digital Medicine; npj Mental Health Research; npj Aging; BMC Medical Imaging; Technology and Health Care; IEEE TCSVT; IEEE TNNLS; IEEE TMM.
+
 ## Connect
 
 I welcome research internships, visiting opportunities, collaborations, and conversations around practical AI systems. If our interests overlap, or you would simply like to exchange ideas, please [get in touch](mailto:Qizhen.Lan@uth.tmc.edu).
